@@ -1,0 +1,80 @@
+{
+  "actions": {
+    "Jump": [
+      "SPACE",
+      "GAMEPAD_SOUTH"
+    ],
+    "alt_fire": [
+      "MOUSERIGHT",
+      "C",
+      "GAMEPAD_L1"
+    ],
+    "move_down": [
+      "S",
+      "ARROWDOWN",
+      "GAMEPAD_DPAD_DOWN"
+    ],
+    "AltFire": [
+      "MOUSERIGHT",
+      "C",
+      "GAMEPAD_L1"
+    ],
+    "Interact": [
+      "E",
+      "GAMEPAD_WEST"
+    ],
+    "move_right": [
+      "D",
+      "ARROWRIGHT",
+      "GAMEPAD_DPAD_RIGHT"
+    ],
+    "move_up": [
+      "W",
+      "ARROWUP",
+      "GAMEPAD_DPAD_UP"
+    ],
+    "MoveBackward": [
+      "S",
+      "ARROWDOWN",
+      "GAMEPAD_DPAD_DOWN"
+    ],
+    "move_left": [
+      "A",
+      "ARROWLEFT",
+      "GAMEPAD_DPAD_LEFT"
+    ],
+    "MoveLeft": [
+      "A",
+      "ARROWLEFT",
+      "GAMEPAD_DPAD_LEFT"
+    ],
+    "MoveRight": [
+      "D",
+      "ARROWRIGHT",
+      "GAMEPAD_DPAD_RIGHT"
+    ],
+    "Fire": [
+      "MOUSELEFT",
+      "F",
+      "GAMEPAD_R1"
+    ],
+    "jump": [
+      "SPACE",
+      "GAMEPAD_SOUTH"
+    ],
+    "fire": [
+      "MOUSELEFT",
+      "F",
+      "GAMEPAD_R1"
+    ],
+    "MoveForward": [
+      "W",
+      "ARROWUP",
+      "GAMEPAD_DPAD_UP"
+    ],
+    "interact": [
+      "E",
+      "GAMEPAD_WEST"
+    ]
+  }
+}

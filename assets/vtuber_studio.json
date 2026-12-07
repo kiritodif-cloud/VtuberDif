@@ -1,0 +1,53 @@
+{
+  "camera": {
+    "mode": "3d",
+    "position": [0.0, 1.38, 1.45],
+    "target": [0.0, 1.25, 0.0],
+    "ortho_size": 5.0
+  },
+  "post_process": {
+    "bloom_enabled": false,
+    "bloom_intensity": 0.0,
+    "bloom_threshold": 1.0,
+    "vignette_intensity": 0.0,
+    "exposure": 1.0,
+    "chromatic_aberration": 0.0
+  },
+  "environment": {
+    "sky_mode": "solid",
+    "zenith_color": [0.09, 0.10, 0.14],
+    "horizon_color": [0.14, 0.16, 0.22],
+    "fog_color": [0.09, 0.10, 0.14],
+    "fog_density": 0.0,
+    "time_of_day": null,
+    "fog_mode": null,
+    "fog_start": null,
+    "fog_end": null
+  },
+  "entities": [
+    {
+      "id": "vtuber_bootstrap",
+      "mesh": "cube",
+      "position": [0.0, -10.0, 0.0],
+      "rotation": [0.0, 0.0, 0.0],
+      "scale": [0.01, 0.01, 0.01],
+      "texture": null,
+      "parent": null,
+      "color": [0.0, 0.0, 0.0, 0.0],
+      "emissive": 0.0,
+      "fresnel_color": [0.0, 0.0, 0.0],
+      "fresnel_power": 1.0,
+      "blend_mode": "opaque",
+      "wireframe": false,
+      "uv_scroll": null,
+      "uv_scale": null,
+      "pbr_material": null,
+      "script": "assets/scripts/vtuber_init.lua",
+      "physics": null,
+      "point_light": null,
+      "spot_light": null,
+      "animation_player": null,
+      "procedural_rig": null
+    }
+  ]
+}

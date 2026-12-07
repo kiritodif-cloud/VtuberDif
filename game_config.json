@@ -1,0 +1,8 @@
+{
+  "title": "VtuberDif Studio",
+  "entry_scene": "assets/vtuber_studio.json",
+  "fullscreen": false,
+  "window_width": 1280,
+  "window_height": 720,
+  "vtuber_mode": true
+}

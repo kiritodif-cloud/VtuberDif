@@ -1,0 +1,7 @@
+# Preferencias locales del usuario
+vtuber_prefs.json
+
+# Logs y temporales
+*.log
+*.tmp
+*.bak
